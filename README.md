@@ -1,4 +1,4 @@
-# SolidWorks Mechanical CAD Portfolio
+<img width="1264" height="335" alt="image" src="https://github.com/user-attachments/assets/4286d49a-352d-4a92-88aa-5fa22a1494c0" /># SolidWorks Mechanical CAD Portfolio
 
 Welcome! I am a B.Tech Electrical Engineering student interested in mechanical product design and CAD modeling.
 This repository showcases a few of my SolidWorks projects, focusing on parts, assemblies, and drawings.
@@ -14,7 +14,7 @@ This repository showcases a few of my SolidWorks projects, focusing on parts, as
 
 ## Projects
 
-### 1. Gear–Pulley Drive Assembly
+### 1. Timer pulley                
 
 **Goal:** Design a basic gear–pulley transmission system to practice part and assembly modeling.
 
@@ -25,8 +25,7 @@ This repository showcases a few of my SolidWorks projects, focusing on parts, as
 
 **Screenshots:**
 
-![Gear Pulley Isometric](Gear-Pulley-Assembly/gear_pulley_isometric.png)
-![Gear Pulley Exploded](Gear-Pulley-Assembly/gear_pulley_exploded.png)
+![Timer Pulley Isometric](Timer_pulley/Timer_pulley_(T50).png)
 
 ---
 
