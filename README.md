@@ -1,77 +1,86 @@
-<img width="1264" height="335" alt="image" src="https://github.com/user-attachments/assets/4286d49a-352d-4a92-88aa-5fa22a1494c0" /># SolidWorks Mechanical CAD Portfolio
+# SolidWorks & Simulation Portfolio
 
-Welcome! I am a B.Tech Electrical Engineering student interested in mechanical product design and CAD modeling.
-This repository showcases a few of my SolidWorks projects, focusing on parts, assemblies, and drawings.
+I am a B.Tech Electrical Engineering student  interested in power electronics, electrical machines, control systems, and mechanical CAD.  
+This repository showcases a few of my **SolidWorks** models and **simulation outputs** related to wind energy and mechanical design.
+
+---
 
 ## Tools & Skills
 
-- SolidWorks: part modeling, assemblies, mates, 2D drawings
-- Basic mechanical design: gears, pulleys, enclosures, simple mechanisms
-- Electrical–mechanical integration: designing enclosures and mechanical structures for power electronics projects
-- Other tools: MATLAB/Simulink, basic Python
+- **CAD & Design:** SolidWorks (parts, assemblies, mates, 2D drawings)
+- **Simulation:** MATLAB/Simulink (converter and motor models), basic Python
+- **Domains:** Renewable energy (HAWT/HVAWT concepts), mechanical drive design (pulleys, timing mechanisms), power electronics
+- **General:** technical documentation, problem solving, collaboration
 
 ---
 
 ## Projects
 
-### 1. Timer pulley                
+### 1. Hybrid Vertical Axis Wind Turbine (HVAWT) – Concept CAD
 
-**Goal:** Design a basic gear–pulley transmission system to practice part and assembly modeling.
+**Folder:** `Hybrid-Vertical-Axis-Wind-Turbine`
+
+**Goal:** Model a conceptual hybrid vertical axis wind turbine structure and rotor assembly.
 
 **Highlights:**
-- Modeled spur gear, pulley, shaft, and key in SolidWorks.
-- Assembled components with appropriate mates to represent rotation and alignment.
-- Generated 2D drawings with dimensions and basic tolerances suitable for fabrication.
+- Modeled the main rotor components (blades, hub, shaft, support structure) in SolidWorks.
+- Used patterns and mates to assemble blades symmetrically around the rotor.
+- Explored how mechanical layout would integrate with an electrical generator and power electronics.
 
 **Screenshots:**
 
-![Timer Pulley Isometric](Timer_pulley/Timer_pulley_(T50).png)
+![HVAWT Isometric](Hybrid-Vertical-Axis-Wind-Turbine/hvawt_isometric.png)  
+![HVAWT Exploded](Hybrid-Vertical-Axis-Wind-Turbine/hvawt_exploded.png)
 
 ---
 
-### 2. DC–DC Converter Enclosure
+### 2. Timer Pulley / Drive Mechanism
 
-**Goal:** Create an enclosure for a DC–DC converter control PCB, linking my power electronics work to mechanical design.
+**Folder:** `Timer-Pulley`
+
+**Goal:** Design a pulley-based timing mechanism to practice precise part modeling and assemblies.
 
 **Highlights:**
-- Designed a control box with mounting bosses, ventilation slots, and cable entry points.
-- Considered simple DFM aspects such as minimum wall thickness and hole spacing.
-- Produced exploded views and drawing sheets to communicate design intent.
+- Created pulley and shaft parts in SolidWorks with proper dimensions for belt drive.
+- Assembled components with appropriate mates to represent rotational motion and alignment.
+- Generated 2D drawings with dimensions that could be used for machining or 3D printing.
 
 **Screenshots:**
 
-![Converter Enclosure Isometric](Converter-Enclosure/enclosure_isometric.png)
+![Timer Pulley Isometric](Timer-Pulley/timer_pulley_isometric.png)
 
 ---
 
-### 3. Mini Horizontal Axis Wind Turbine Rotor
+### 3.Some simulated videos
 
-**Goal:** Model a simplified rotor assembly for a small HAWT concept.
+**Folder:** `Simulated-Videos`
+
+**Goal:** Document some of my simulation work related to DC–DC converters and motor control.
 
 **Highlights:**
-- Modeled rotor blades, hub, and shaft using parametric sketches.
-- Used circular patterns and mates to assemble the rotor on a simple support frame.
-- Explored how mechanical rotor design interacts with electrical generator placement.
+- Simulated videos of the models
+- Shows how my SolidWorks CAD work connects to my core electrical engineering domain.
 
-**Screenshots:**
-
-![HAWT Rotor Isometric](HAWT-Rotor/hawt_isometric.png)
 
 ---
 
 ## How to View
 
-You can browse each project folder to see:
-- Images (PNG screenshots)
-- Drawings (PDFs)
-- Notes on the design process
+You can browse each folder to see:
 
-If you’d like more details or native SolidWorks files (`.SLDPRT`, `.SLDASM`, `.SLDDRW`), feel free to contact me.
+- PNG images of models, assemblies, and simulation results
+- PDF drawings (where available)
+- A brief description of each project here in the README
+
+If native SolidWorks files (`.SLDPRT`, `.SLDASM`, `.SLDDRW`) are needed for review or collaboration, I can share them on request.
 
 ---
 
-## Contact
+## About Me
 
-- Name: [Your Name]
-- Email: [your.email@gmail.com]
-- LinkedIn: [linkedin.com/in/yourprofile]
+- **Name:** Shreyansh Kushwaha  
+- **Degree:** B.Tech, Electrical Engineering student  
+- **Location:** Ayodhya, Uttar Pradesh, India  
+- **Interests:** Power electronics, electrical machines, control systems, wind energy (HVAWT), mechanical CAD (SolidWorks)  
+- **Contact:** shrewaha@gmail.com  
+- **LinkedIn:** https://www.linkedin.com/in/shrewaha?utm_source=share_via&utm_content=profile&utm_medium=member_android
