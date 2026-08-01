@@ -29,7 +29,7 @@ This project contains different parts and sub‑assemblies of a conceptual hybri
 
 These files show the complete assembled turbine and its hexagonal base.
 
-![HVAWT Assembled](Hybrid verticle Axis Wind Turbine/Assembled model/complete assembled model drawing.PNG)
+![HVAWT Assembled](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Assembled_model/completebase_in_hexagonal.PNG)
 
 #### Base
 
@@ -38,7 +38,7 @@ These files show the complete assembled turbine and its hexagonal base.
 
 The base supports the turbine structure and is modeled for stability and manufacturability.
 
-![Base Isometric](Hybrid verticle Axis Wind Turbine/Base/BASE  IRON isometric.PNG)
+![Base Isometric](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Base/BASE_IRON_isometric.PNG)
 
 #### Darrieus Blade
 
@@ -47,7 +47,7 @@ The base supports the turbine structure and is modeled for stability and manufac
 
 These files represent Darrieus‑type blades, with one drawing in PDF and one image preview.
 
-![Darrieus Blade](Hybrid verticle Axis Wind Turbine/Darrieus blade/DB1400_700D_230CL.PNG)
+![Darrieus Blade](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Darrieus_blade/DB1400_700D_230CL.PNG)
 
 #### Flange
 
@@ -56,7 +56,7 @@ These files represent Darrieus‑type blades, with one drawing in PDF and one im
 
 The flange connects rotating elements and transmits torque from the rotor to the shaft.
 
-![Flange Isometric](Hybrid verticle Axis Wind Turbine/Flange/flange Isometric.PNG)
+![Flange Isometric](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Flange/flange_Isometric.PNG)
 
 #### Savonius Blade
 
@@ -65,7 +65,7 @@ The flange connects rotating elements and transmits torque from the rotor to the
 
 These files show Savonius‑type blades used in the hybrid configuration.
 
-![Savonius Blade Isometric](Hybrid verticle Axis Wind Turbine/Savonius blade/SB700=700 isomaetric .PNG)
+![Savonius Blade Isometric](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Savonius_blade/SB700_700isomaetric.PNG)
 
 #### Shaft
 
@@ -76,7 +76,7 @@ These files show Savonius‑type blades used in the hybrid configuration.
 
 The shaft set provides the mechanical connection between blades, flange, and generator.
 
-![Inner Shaft Isometric](Hybrid verticle Axis Wind Turbine/Shaft/Inner Shaft isometric.PNG)
+![Inner Shaft Isometric](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Shaft/Inner_Shaft_isometric.PNG)
 
 #### Solar Panel
 
@@ -86,9 +86,8 @@ The shaft set provides the mechanical connection between blades, flange, and gen
 
 These files model a solar panel structure, integrating an additional renewable source with the turbine system.
 
-![Solar Panel Isometric](Hybrid verticle Axis Wind Turbine/Solar panel/SOLAR PANEL Isometric.PNG)
+![Solar Panel Isometric](SolidWorks-Portfolio/Hybrid-verticle-Axis-Wind-Turbine/Solar_panel/SOLAR_PANEL_Isometric.PNG)
 
----
 
 ### 2. Turbine & Blade Simulations (Videos)
 
@@ -127,7 +126,7 @@ This project contains a timer pulley design used for a drive mechanism.
 
 The pulley is modeled in SolidWorks and documented with a detailed drawing suitable for manufacturing.
 
-![Timer Pulley](Timer pulley/Timer pulley (T50).PNG)
+![Timer Pulley](SolidWorks-Portfolio/Timer-pulley/Timer_pulley(T50).PNG)
 
 ---
 
