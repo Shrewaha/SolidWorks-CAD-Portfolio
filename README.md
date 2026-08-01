@@ -29,9 +29,7 @@ This repository showcases a few of my **SolidWorks** models and **simulation out
 
 **Screenshots:**
 
-![HVAWT Isometric](Hybrid-Vertical-Axis-Wind-Turbine/hvawt_isometric.png)  
-![HVAWT Exploded](Hybrid-Vertical-Axis-Wind-Turbine/hvawt_exploded.png)
-
+  ![HVAWT](Hybrid-Vertical-Axis-Wind-Turbine)  
 ---
 
 ### 2. Timer Pulley / Drive Mechanism
@@ -47,7 +45,7 @@ This repository showcases a few of my **SolidWorks** models and **simulation out
 
 **Screenshots:**
 
-![Timer Pulley Isometric](Timer-Pulley/timer_pulley_isometric.png)
+![Timer Pulley ](Timer-Pulley/timer_pulley_isometric.png)
 
 ---
 
