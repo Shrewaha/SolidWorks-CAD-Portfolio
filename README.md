@@ -1,16 +1,16 @@
 # SolidWorks & Simulation Portfolio
 
-I am a B.Tech Electrical Engineering student  interested in power electronics, electrical machines, control systems, and mechanical CAD.  
-This repository showcases a few of my **SolidWorks** models and **simulation outputs** related to wind energy and mechanical design.
+I am a B.Tech Electrical Engineering student (AKTU) interested in power electronics, electrical machines, control systems, and mechanical CAD.  
+This repository showcases some of my **SolidWorks** models and **simulation outputs** related to hybrid vertical axis wind turbines and pulley mechanisms.
 
 ---
 
 ## Tools & Skills
 
-- **CAD & Design:** SolidWorks (parts, assemblies, mates, 2D drawings)
-- **Simulation:** MATLAB/Simulink (converter and motor models), basic Python
-- **Domains:** Renewable energy (HAWT/HVAWT concepts), mechanical drive design (pulleys, timing mechanisms), power electronics
-- **General:** technical documentation, problem solving, collaboration
+- **CAD & Design:** SolidWorks (part modeling, assemblies, mates, 2D drawings)
+- **Simulation:** MATLAB/Simulink (power electronics and machine models), animation/simulation videos
+- **Domains:** Hybrid vertical axis wind turbines (HVAWT), pulley drive mechanisms, renewable energy concepts
+- **General:** engineering drawings, technical documentation, problem solving
 
 ---
 
@@ -18,67 +18,135 @@ This repository showcases a few of my **SolidWorks** models and **simulation out
 
 ### 1. Hybrid Vertical Axis Wind Turbine (HVAWT) – Concept CAD
 
-**Folder:** `Hybrid-Vertical-Axis-Wind-Turbine`
+**Folder:** `Hybrid verticle Axis Wind Turbine`
 
-**Goal:** Model a conceptual hybrid vertical axis wind turbine structure and rotor assembly.
+This project contains different parts and sub‑assemblies of a conceptual hybrid vertical axis wind turbine, including the base, Darrieus and Savonius blades, shafts, flange, and solar panel structure.
 
-**Highlights:**
-- Modeled the main rotor components (blades, hub, shaft, support structure) in SolidWorks.
-- Used patterns and mates to assemble blades symmetrically around the rotor.
-- Explored how mechanical layout would integrate with an electrical generator and power electronics.
+#### Assembled Model
 
-**Screenshots:**
+- `Assembled model/complete assembled model drawing.PNG`  
+- `Assembled model/completebase in hexagonal.PNG`
 
-  ![HVAWT](Hybrid-Vertical-Axis-Wind-Turbine)  
+These files show the complete assembled turbine and its hexagonal base.
+
+![HVAWT Assembled](Hybrid verticle Axis Wind Turbine/Assembled model/complete assembled model drawing.PNG)
+
+#### Base
+
+- `Base/BASE  IRON isometric.PNG`  
+- `Base/BASE IRON Drawing.PNG`
+
+The base supports the turbine structure and is modeled for stability and manufacturability.
+
+![Base Isometric](Hybrid verticle Axis Wind Turbine/Base/BASE  IRON isometric.PNG)
+
+#### Darrieus Blade
+
+- `Darrieus blade/DB1300_666.67D_260CL.pdf`  
+- `Darrieus blade/DB1400_700D_230CL.PNG`
+
+These files represent Darrieus‑type blades, with one drawing in PDF and one image preview.
+
+![Darrieus Blade](Hybrid verticle Axis Wind Turbine/Darrieus blade/DB1400_700D_230CL.PNG)
+
+#### Flange
+
+- `Flange/flange drawing.PNG`  
+- `Flange/flange Isometric.PNG`
+
+The flange connects rotating elements and transmits torque from the rotor to the shaft.
+
+![Flange Isometric](Hybrid verticle Axis Wind Turbine/Flange/flange Isometric.PNG)
+
+#### Savonius Blade
+
+- `Savonius blade/SB700=700 drawing.PNG`  
+- `Savonius blade/SB700=700 isomaetric .PNG`
+
+These files show Savonius‑type blades used in the hybrid configuration.
+
+![Savonius Blade Isometric](Hybrid verticle Axis Wind Turbine/Savonius blade/SB700=700 isomaetric .PNG)
+
+#### Shaft
+
+- `Shaft/Inner Shaft Drawing.PNG`  
+- `Shaft/Inner Shaft isometric.PNG`  
+- `Shaft/Outer Shaft Isometric view.PNG`  
+- `Shaft/Outer Shaft Isometric view.SLDPRT` (native SolidWorks part)
+
+The shaft set provides the mechanical connection between blades, flange, and generator.
+
+![Inner Shaft Isometric](Hybrid verticle Axis Wind Turbine/Shaft/Inner Shaft isometric.PNG)
+
+#### Solar Panel
+
+- `Solar panel/SOLAR PANEL Drawing.PNG`  
+- `Solar panel/SOLAR PANEL Isometric.PNG`  
+- `Solar panel/SOLAR PANEL Zoomed.PNG`
+
+These files model a solar panel structure, integrating an additional renewable source with the turbine system.
+
+![Solar Panel Isometric](Hybrid verticle Axis Wind Turbine/Solar panel/SOLAR PANEL Isometric.PNG)
+
 ---
 
-### 2. Timer Pulley / Drive Mechanism
+### 2. Turbine & Blade Simulations (Videos)
 
-**Folder:** `Timer-Pulley`
+**Folder:** `Some Simulated videos`
 
-**Goal:** Design a pulley-based timing mechanism to practice precise part modeling and assemblies.
+This folder contains animation and simulation videos related to turbine assembly and blade behaviour.
 
-**Highlights:**
-- Created pulley and shaft parts in SolidWorks with proper dimensions for belt drive.
-- Assembled components with appropriate mates to represent rotational motion and alignment.
-- Generated 2D drawings with dimensions that could be used for machining or 3D printing.
+**Files:**
 
-**Screenshots:**
+- `Assem1.avi`  
+- `Assem1.mp4`  
+- `DB200-1500.mp4`  
+- `FMSB600-2000(12).mp4`  
+- `savonius2.mp4`  
+- `savounis.mp4`
 
-![Timer Pulley ](Timer-Pulley/timer_pulley_isometric.png)
+These videos illustrate:
 
----
+- Assembly motion of the turbine.  
+- Behaviour of Darrieus and Savonius blades at different operating conditions.
 
-### 3.Some simulated videos
-
-**Folder:** `Simulated-Videos`
-
-**Goal:** Document some of my simulation work related to DC–DC converters and motor control.
-
-**Highlights:**
-- Simulated videos of the models
-- Shows how my SolidWorks CAD work connects to my core electrical engineering domain.
-
+> Note: GitHub may not preview all video formats inline; you can download them and view locally.
 
 ---
 
-## How to View
+### 3. Timer Pulley – Drive Mechanism
 
-You can browse each folder to see:
+**Folder:** `Timer pulley`
 
-- PNG images of models, assemblies, and simulation results
-- PDF drawings (where available)
-- A brief description of each project here in the README
+This project contains a timer pulley design used for a drive mechanism.
 
-If native SolidWorks files (`.SLDPRT`, `.SLDASM`, `.SLDDRW`) are needed for review or collaboration, I can share them on request.
+**Files:**
+
+- `Timer pulley drawing.pdf`  
+- `Timer pulley (T50).PNG`
+
+The pulley is modeled in SolidWorks and documented with a detailed drawing suitable for manufacturing.
+
+![Timer Pulley](Timer pulley/Timer pulley (T50).PNG)
+
+---
+
+## How to View This Portfolio
+
+- Open each project folder in this repository:
+  - **Hybrid verticle Axis Wind Turbine** – SolidWorks parts, assemblies, and drawings.
+  - **Some Simulated videos** – simulation and animation videos.
+  - **Timer pulley** – pulley model and engineering drawing.
+- Click `.PNG` and `.PDF` files to preview them directly in your browser.
+- Download `.mp4` and `.avi` files to view simulation videos.
 
 ---
 
 ## About Me
 
-- **Name:** Shreyansh Kushwaha  
-- **Degree:** B.Tech, Electrical Engineering student  
+- **Name:** Shreyansh Kushwaha
+- **Degree:** B.Tech, Electrical Engineering 
 - **Location:** Ayodhya, Uttar Pradesh, India  
-- **Interests:** Power electronics, electrical machines, control systems, wind energy (HVAWT), mechanical CAD (SolidWorks)  
-- **Contact:** shrewaha@gmail.com  
+- **Interests:** Power electronics, electrical machines, control systems, renewable energy (HVAWT), SolidWorks CAD  
+- **Contact:** shrewaha@gmail.com 
 - **LinkedIn:** https://www.linkedin.com/in/shrewaha?utm_source=share_via&utm_content=profile&utm_medium=member_android
